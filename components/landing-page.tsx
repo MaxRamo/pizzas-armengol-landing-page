@@ -332,7 +332,7 @@ export function LandingPage() {
             <div className="relative order-2 lg:order-1">
               <div className="absolute -inset-10 rounded-full bg-[#d9472f]/20 blur-3xl" />
               <img
-                src="/img/tomate.jpg"
+                src="/img/tomateyhuevo.png"
                 alt="Pizza en horno de leña artesanal"
                 className="relative aspect-square w-full max-w-xl rounded-[45%_45%_8%_8%] object-cover shadow-2xl"
               />
