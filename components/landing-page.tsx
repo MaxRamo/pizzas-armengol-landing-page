@@ -445,7 +445,7 @@ export function LandingPage() {
         <section className="final-cta relative overflow-hidden px-5 py-28 text-center lg:py-40">
           <div className="absolute inset-0 opacity-20">
             <img
-              src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1800&q=80"
+              src="/img/tomateyhuevo.png"
               alt=""
               className="size-full object-cover"
             />
