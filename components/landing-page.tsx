@@ -25,9 +25,9 @@ const pizzas = [
     tag: 'La de siempre'
   },
   {
-    name: 'Especial con morrones',
-    description: 'Muzzarella, morrones asados y aceitunas.',
-    image: '/img/morron.png',
+    name: 'Especial con jamón cocido',
+    description: 'Muzzarella, jamón cocido y aceitunas.',
+    image: '/img/jamoncocido.png',
     tag: 'Bien argentina'
   },
   {
