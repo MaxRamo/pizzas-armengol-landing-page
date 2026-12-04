@@ -114,7 +114,9 @@ export function LandingPage() {
             <a className="nav-link" href="#inicio">Inicio</a>
             <a className="nav-link" href="#pizza">Nuestra pizza</a>
             <a className="nav-link" href="#variedades">Variedades</a>
+            <a className="nav-link" href="#promociones">Promociones</a>
             <a className="nav-link" href="#nosotros">Nosotros</a>
+            <a className="nav-link" href="#ubicacion">Ubicación</a>
             <a className="nav-link" href="#delivery">Delivery</a>
           </div>
 
@@ -137,7 +139,9 @@ export function LandingPage() {
               <a onClick={closeMenu} className="mobile-link" href="#inicio">Inicio</a>
               <a onClick={closeMenu} className="mobile-link" href="#pizza">Nuestra pizza</a>
               <a onClick={closeMenu} className="mobile-link" href="#variedades">Variedades</a>
+              <a onClick={closeMenu} className="mobile-link" href="#promociones">Promociones</a>
               <a onClick={closeMenu} className="mobile-link" href="#nosotros">Nosotros</a>
+              <a onClick={closeMenu} className="mobile-link" href="#ubicacion">Ubicación</a>
               <a onClick={closeMenu} className="mobile-link" href="#delivery">Delivery</a>
               <OrderButton className="mt-4 w-full" />
             </div>
@@ -324,6 +328,44 @@ export function LandingPage() {
           </div>
         </section>
 
+
+        <section
+          id="promociones"
+          className="relative overflow-hidden border-y border-[#e8b866]/20 bg-[#241814] px-5 py-24 lg:px-10 lg:py-32"
+        >
+          <div className="pointer-events-none absolute -left-32 top-20 size-80 rounded-full bg-[#d9472f]/15 blur-3xl" />
+          <div className="pointer-events-none absolute -right-32 bottom-10 size-80 rounded-full bg-[#e8b866]/10 blur-3xl" />
+
+          <div className="relative mx-auto max-w-[1100px]">
+            <div className="mb-12 text-center">
+              <p className="eyebrow mb-5 justify-center">
+                <span className="eyebrow-line" /> Ofertas para compartir <span className="eyebrow-line" />
+              </p>
+              <h2 className="font-display text-6xl font-black uppercase leading-none tracking-[-.05em] md:text-8xl">
+                Nuestras <span className="text-[#d9472f]">promociones</span>
+              </h2>
+              <p className="mx-auto mt-6 max-w-xl text-[#cfc1ad]">
+                Aprovechá nuestras promos especiales para reuniones, eventos y momentos para compartir.
+              </p>
+            </div>
+
+            <div className="overflow-hidden rounded-2xl border-[5px] border-[#e8b866] bg-[#f2e4ca] p-2 shadow-[0_25px_80px_rgba(0,0,0,.45)] sm:p-4">
+              <img
+                src="/img/promociones-navidenas.png"
+                alt="Promociones navideñas de Pizzas Armengol: latones de pizza, empanadas y combos para eventos con sus precios"
+                className="mx-auto h-auto w-full max-w-[850px] object-contain"
+                loading="lazy"
+              />
+            </div>
+
+            <div className="mt-10 flex justify-center">
+              <OrderButton className="px-8 py-4">
+                Consultar promociones por WhatsApp
+              </OrderButton>
+            </div>
+          </div>
+        </section>
+
         <section
           id="nosotros"
           className="process-section relative overflow-hidden bg-[#241814] px-5 py-24 lg:px-10 lg:py-32"
@@ -412,6 +454,49 @@ export function LandingPage() {
         </section>
 
         
+
+
+        <section
+          id="ubicacion"
+          className="relative overflow-hidden bg-[#171210] px-5 py-24 lg:px-10 lg:py-32"
+        >
+          <div className="mx-auto grid max-w-[1400px] items-center gap-12 lg:grid-cols-[.75fr_1.25fr]">
+            <div>
+              <p className="eyebrow mb-5">
+                <span className="eyebrow-line" /> Vení a conocernos
+              </p>
+              <h2 className="font-display text-6xl font-black uppercase leading-[.85] tracking-[-.06em] md:text-8xl">
+                Dónde<br />
+                <span className="text-[#d9472f]">estamos</span>
+              </h2>
+              <p className="mt-7 max-w-md text-lg leading-relaxed text-[#cfc1ad]">
+                Encontranos en San Juan. Consultá cómo llegar y planificá tu visita desde Google Maps.
+              </p>
+              <p className="mt-5 text-sm font-bold uppercase tracking-widest text-[#e8b866]">
+                Ubicación GPS · San Juan, Argentina
+              </p>
+              <a
+                href="https://www.google.com/maps/dir/?api=1&destination=-31.5576241%2C-68.5388901"
+                target="_blank"
+                rel="noreferrer"
+                className="mt-8 inline-flex items-center justify-center gap-2 rounded-full bg-[#d9472f] px-6 py-3 text-xs font-black uppercase tracking-[.14em] text-white transition hover:-translate-y-1 hover:bg-[#ef5838] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#e8b866]"
+              >
+                Cómo llegar <ArrowUpRight className="size-4" />
+              </a>
+            </div>
+
+            <div className="overflow-hidden rounded-2xl border-4 border-[#e8b866] bg-[#241814] shadow-[0_25px_80px_rgba(0,0,0,.45)]">
+              <iframe
+                title="Ubicación de Pizzas Armengol en Google Maps"
+                src="https://www.google.com/maps?q=-31.5576241,-68.5388901&z=16&output=embed"
+                className="h-[360px] w-full sm:h-[460px]"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                allowFullScreen
+              />
+            </div>
+          </div>
+        </section>
 
         <section
           id="delivery"
